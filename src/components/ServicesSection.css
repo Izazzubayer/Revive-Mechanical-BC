@@ -1,0 +1,64 @@
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.2s;
+}
+
+.service-card:hover {
+  /* Airtable design uses minimal hover states and flat cards, but subtle translate is fine */
+  transform: translateY(-2px);
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--colors-ink);
+  margin-bottom: var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.service-title {
+  margin-bottom: var(--spacing-sm);
+  font-family: var(--font-family-haas);
+  font-weight: 500;
+  color: var(--colors-ink);
+}
+
+.service-desc {
+  color: var(--colors-body);
+  margin-bottom: var(--spacing-lg);
+  flex-grow: 1;
+  font-family: var(--font-family-haas);
+  line-height: 1.5;
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  margin-top: auto;
+}
+
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+}

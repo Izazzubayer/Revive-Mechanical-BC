@@ -1,0 +1,107 @@
+.booking-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.booking-card {
+  padding: var(--spacing-xxl);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-lg);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-label {
+  font-family: var(--font-family-haas);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--colors-ink);
+}
+
+.form-input, .form-select, .form-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--rounded-sm);
+  border: 1px solid var(--colors-hairline);
+  background-color: var(--colors-canvas);
+  font-family: var(--font-family-haas);
+  font-size: 14px;
+  color: var(--colors-ink);
+  transition: border-color 0.2s;
+  height: 44px;
+}
+
+.form-textarea {
+  height: auto;
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  outline: none;
+  border-color: var(--colors-info-border);
+}
+
+.file-upload-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.form-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  border: 0;
+}
+
+.file-upload-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: var(--spacing-xl);
+  border: 1px dashed var(--colors-border-strong);
+  border-radius: var(--rounded-sm);
+  background-color: var(--colors-canvas);
+  color: var(--colors-muted);
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+  text-align: center;
+}
+
+.file-upload-label:hover {
+  background-color: var(--colors-surface-soft);
+  border-color: var(--colors-ink);
+}
+
+.form-file-input:focus + .file-upload-label {
+  border-color: var(--colors-info-border);
+}
+
+.booking-submit-wrapper {
+  margin-top: var(--spacing-xl);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

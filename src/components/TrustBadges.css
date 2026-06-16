@@ -1,0 +1,42 @@
+.logo-strip {
+  background-color: var(--colors-canvas);
+  padding: var(--spacing-xl) 0; /* 32px padding from DESIGN.md */
+}
+
+.badges-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: var(--spacing-xl);
+  width: 100%;
+}
+
+.badge-item {
+  height: 48px;
+  max-width: 160px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .badges-container {
+    flex-wrap: wrap;
+    gap: var(--spacing-lg);
+  }
+}
+
+/* Mobile: 3-up on mobile as per DESIGN.md logo-strip */
+@media (max-width: 768px) {
+  .badges-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    justify-items: center;
+  }
+  .badge-item {
+    height: 40px;
+    max-width: 100px;
+  }
+}

@@ -1,0 +1,29 @@
+.why-features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.why-feature-card {
+  text-align: left;
+}
+
+.why-feature-icon {
+  margin-bottom: var(--spacing-lg);
+  color: var(--colors-on-primary);
+  opacity: 0.9;
+}
+
+@media (max-width: 1024px) {
+  .why-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+  }
+}
+
+@media (max-width: 768px) {
+  .why-features-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+}

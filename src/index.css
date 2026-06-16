@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Colors */
+  --colors-primary: #181d26;
+  --colors-primary-active: #0d1218;
+  --colors-ink: #181d26;
+  --colors-body: #333840;
+  --colors-muted: #41454d;
+  --colors-hairline: #dddddd;
+  --colors-border-strong: #9297a0;
+  --colors-canvas: #ffffff;
+  --colors-surface-soft: #f8fafc;
+  --colors-surface-strong: #e0e2e6;
+  --colors-surface-dark: #181d26;
+  --colors-surface-dark-elevated: #1d1f25;
+  --colors-signature-coral: #aa2d00;
+  --colors-signature-forest: #0a2e0e;
+  --colors-signature-cream: #f5e9d4;
+  --colors-signature-peach: #fcab79;
+  --colors-signature-mint: #a8d8c4;
+  --colors-signature-yellow: #f4d35e;
+  --colors-signature-mustard: #d9a441;
+  --colors-on-primary: #ffffff;
+  --colors-on-dark: #ffffff;
+  --colors-link: #1b61c9;
+  --colors-link-active: #1a3866;
+  --colors-info: #254fad;
+  --colors-info-border: #458fff;
+  --colors-success: #006400;
+  --colors-success-border: #39bf45;
+  --colors-pricing-ink: #1d1f25;
+
+  /* Typography variables */
+  --font-family-haas: "Manrope", system-ui, sans-serif;
+  --font-family-inter: "Manrope", system-ui, sans-serif;
+  --font-family-heading: "Outfit", sans-serif;
+  
+  /* Spacing */
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  --spacing-section: 96px;
+
+  /* Rounded */
+  --rounded-xs: 2px;
+  --rounded-sm: 6px;
+  --rounded-md: 10px;
+  --rounded-lg: 12px;
+  --rounded-pill: 9999px;
+  --rounded-full: 9999px;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-haas);
+  background-color: var(--colors-canvas);
+  color: var(--colors-body);
+  line-height: 1.25;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading);
+  color: var(--colors-ink);
+  font-weight: 500; /* Outfit looks fantastic at slightly heavier weights for headings */
+  margin: 0;
+  letter-spacing: -0.02em; /* Gives Outfit that tight premium feel */
+}
+
+a {
+  text-decoration: none;
+  color: var(--colors-link);
+}
+
+a:hover {
+  color: var(--colors-link-active);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xxl);
+}
+
+.section {
+  padding: var(--spacing-section) 0;
+}
+
+/* ── Typography Roles ── */
+.display-xl { font-family: var(--font-family-heading); font-size: 48px; font-weight: 500; line-height: 1.1; letter-spacing: -0.02em; }
+.display-lg { font-family: var(--font-family-heading); font-size: 40px; font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; }
+.display-md { font-family: var(--font-family-heading); font-size: 32px; font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; }
+.title-lg { font-family: var(--font-family-heading); font-size: 24px; font-weight: 500; line-height: 1.35; letter-spacing: -0.01em; }
+.title-md { font-family: var(--font-family-heading); font-size: 20px; font-weight: 500; line-height: 1.5; letter-spacing: -0.01em; }
+.title-sm { font-family: var(--font-family-heading); font-size: 18px; font-weight: 600; line-height: 1.4; }
+.label-md { font-family: var(--font-family-haas); font-size: 16px; font-weight: 500; line-height: 1.4; }
+.body-md { font-family: var(--font-family-haas); font-size: 14px; font-weight: 400; line-height: 1.25; }
+
+/* ── Skip link (WCAG) ── */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--spacing-md);
+  background: var(--colors-primary);
+  color: var(--colors-on-primary);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: 0 0 var(--rounded-md) var(--rounded-md);
+  font-weight: 500;
+  z-index: 9999;
+  text-decoration: none;
+  transition: top 0.2s;
+}
+.skip-link:focus { top: 0; }
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-family-haas);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background-color: var(--colors-primary);
+  color: var(--colors-on-primary);
+  border-radius: var(--rounded-lg);
+  padding: 16px 24px;
+}
+
+.btn-primary:hover, .btn-primary:active {
+  background-color: var(--colors-primary-active);
+  color: var(--colors-on-primary);
+}
+
+.btn-secondary {
+  background-color: var(--colors-canvas);
+  color: var(--colors-ink);
+  border-radius: var(--rounded-lg);
+  padding: 16px 24px;
+  border: 1px solid var(--colors-hairline);
+}
+
+.btn-secondary:hover, .btn-secondary:active {
+  background-color: var(--colors-surface-soft);
+}
+
+.btn-secondary-on-dark {
+  background-color: var(--colors-canvas);
+  color: var(--colors-ink);
+  border-radius: var(--rounded-lg);
+  padding: 16px 24px;
+}
+
+.btn-icon-circular {
+  background-color: var(--colors-canvas);
+  color: var(--colors-ink);
+  border-radius: var(--rounded-full);
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--colors-hairline);
+}
+
+/* ── Surfaces ── */
+.surface-canvas { background-color: var(--colors-canvas); color: var(--colors-ink); }
+.signature-coral-card {
+  background-color: var(--colors-signature-coral);
+  color: var(--colors-on-primary);
+  border-radius: var(--rounded-lg);
+  padding: var(--spacing-xxl);
+}
+.signature-coral-card h1, .signature-coral-card h2, .signature-coral-card h3, .signature-coral-card p {
+  color: var(--colors-on-primary);
+}
+
+.signature-forest-card {
+  background-color: var(--colors-signature-forest);
+  color: var(--colors-on-primary);
+  border-radius: var(--rounded-lg);
+  padding: var(--spacing-xxl);
+}
+.signature-forest-card h1, .signature-forest-card h2, .signature-forest-card h3, .signature-forest-card p {
+  color: var(--colors-on-primary);
+}
+
+.hero-card-dark {
+  background-color: var(--colors-surface-dark);
+  color: var(--colors-on-dark);
+  border-radius: var(--rounded-lg);
+  padding: var(--spacing-xxl);
+}
+.hero-card-dark h1, .hero-card-dark h2, .hero-card-dark h3, .hero-card-dark p {
+  color: var(--colors-on-dark);
+}
+
+.feature-card-tabbed {
+  background-color: var(--colors-surface-soft);
+  color: var(--colors-ink);
+  border-radius: var(--rounded-lg);
+  padding: var(--spacing-xl);
+}
+
+.cream-callout-card {
+  background-color: var(--colors-signature-cream);
+  color: var(--colors-ink);
+  border-radius: var(--rounded-md);
+  padding: var(--spacing-lg);
+}
+
+.demo-grid-card {
+  background-color: var(--colors-canvas); /* Default */
+  color: var(--colors-ink);
+  border-radius: var(--rounded-md);
+  padding: var(--spacing-md);
+}
+
+.demo-grid-card.peach { background-color: var(--colors-signature-peach); }
+.demo-grid-card.mint { background-color: var(--colors-signature-mint); }
+.demo-grid-card.yellow { background-color: var(--colors-signature-yellow); }
+.demo-grid-card.mustard { background-color: var(--colors-signature-mustard); }
+
+/* Utilities */
+.text-center { text-align: center; }
+.text-muted { color: var(--colors-muted); }
+
+@media (max-width: 768px) {
+  .section { padding: 48px 0; } /* Half of section spacing */
+  .container { padding: 0 var(--spacing-lg); }
+}
